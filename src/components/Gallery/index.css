@@ -1,6 +1,6 @@
 .listitem {
   display: flex;
- 
+
   list-style-type: none;
 }
 
@@ -14,18 +14,16 @@
   width: 90vw;
   border-radius: 20px;
   padding-top: 30px;
- 
 }
 .para1 {
   color: #1e293b;
   font-size: 35px;
   font-weight: 10px;
- 
+
   text-align: left;
 }
 para2 {
   color: #64748b;
   font-size: 30px;
   font-family: Roboto;
-
 }

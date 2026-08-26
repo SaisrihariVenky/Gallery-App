@@ -76,7 +76,7 @@ const imagesList = [
 class Gallery extends Component {
   state = {
     activeTabId: imagesList[0].id,
-    largerImage: imagesList[0].imageUrl,
+    // largerImage: imagesList[0].imageUrl,
   }
 
   ActiveImage = id => {
@@ -86,7 +86,7 @@ class Gallery extends Component {
   }
 
   render() {
-    const {activeTabId, largerImage} = this.state
+    const {activeTabId} = this.state
     const FullFiltered = imagesList.filter(each => each.id === activeTabId)
     const {imageUrl, imageAltText} = FullFiltered[0] // main logic of the question is using
     return (

@@ -4,5 +4,6 @@
 
 .OnImage {
   opacity: 0.5;
+  outline:none;
+  border:none;
 }
-
